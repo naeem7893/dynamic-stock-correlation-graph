@@ -1,0 +1,19 @@
+# Licensed market data must never be committed
+data/
+*.xlsx
+*.xls
+
+# Results are large; only outputs/latest/ (three pictures) is kept in Git
+outputs/*
+!outputs/latest/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / system
+.vscode/
+.DS_Store
+Thumbs.db
